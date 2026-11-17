@@ -475,6 +475,11 @@ export function Footer() {
                 Browser availability & manual install
               </a>
             </li>
+            <li>
+              <a href="/privacy" className="text-muted-foreground hover:text-foreground">
+                Privacy policy
+              </a>
+            </li>
           </ul>
         </div>
         <p className="font-mono text-[11px] text-subtle md:col-span-12">
